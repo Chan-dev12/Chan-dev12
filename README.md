@@ -49,16 +49,6 @@ Three Gemini agents argue every trade. The **Decision Maker** proposes one, the 
 </td>
 <td width="50%" valign="top">
 
-### ⏳ [Sabr](https://github.com/Chan-dev12/Sabr)
-An agent that recovers failed UPI AutoPay debits. It works out *why* each one failed and retries when the payer actually has money, within NPCI's 4-attempt and pre-debit-notice rules.
-**78.5% recovered vs 56.6% for a fixed retry ladder, with 40% fewer presentments.** Covered by 92 tests.
-
-`Python` `Agents` `Payments` · *Razorpay AI Buildathon*
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 📐 [Calipers](https://github.com/Chan-dev12/Calipers)
 RAG built from scratch, plus an evaluation harness that shows which design choices helped. No LangChain, no vector DB, two pip packages. Hybrid BM25 + dense retrieval lifted **NDCG@10 from 0.558 to 0.695**, reported with bootstrap CIs against a human-verified answer key.
